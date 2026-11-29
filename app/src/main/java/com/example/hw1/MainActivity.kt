@@ -95,7 +95,7 @@ class MainActivity : AppCompatActivity() {
         isPlaying = false
         handler.removeCallbacks(gameLoop)
         main_LBL_gameOver.visibility = View.VISIBLE
-        main_BTN_start.text = "TRY AGAIN"      // אחרי הפסד הכפתור אומר TRY AGAIN
+        main_BTN_start.text = getString(R.string.try_again)   // אחרי הפסד הכפתור אומר TRY AGAIN
         main_BTN_start.visibility = View.VISIBLE
     }
 
@@ -137,7 +137,7 @@ class MainActivity : AppCompatActivity() {
 
     // התנגשות: הודעה + רטט
     private fun onCrash() {
-        Toast.makeText(this, "🦈 אאוץ'! כריש!", Toast.LENGTH_SHORT).show()
+        Toast.makeText(this, getString(R.string.crash_message), Toast.LENGTH_SHORT).show()
         vibrate()
     }
 

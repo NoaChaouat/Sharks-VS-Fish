@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">כרישים נגד דג</string>
+    <string name="start">התחלה</string>
+    <string name="try_again">נסו שוב</string>
+    <string name="game_over">המשחק נגמר</string>
+    <string name="crash_message">🦈 אאוץ\'! כריש!</string>
+</resources>

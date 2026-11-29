@@ -1,3 +1,7 @@
 <resources>
-    <string name="app_name">hw1</string>
+    <string name="app_name">Sharks VS Fish</string>
+    <string name="start">START</string>
+    <string name="try_again">TRY AGAIN</string>
+    <string name="game_over">GAME OVER</string>
+    <string name="crash_message">🦈 Ouch! Shark!</string>
 </resources>
